@@ -12,39 +12,39 @@ Picking a gateway by price means tabbing between pricing pages. This tool writes
 
 ## Latest snapshot
 
-_Auto-updated 2026-11-30T13:00:26Z — 236 models, 164 uniquely matched on OpenRouter, 138 of those cheaper on AtmoRouter in this snapshot._
+_Auto-updated 2026-12-07T12:46:47Z — 149 models, 89 uniquely matched on OpenRouter, 87 of those cheaper on AtmoRouter in this snapshot._
 
 ## Cheapest 25 models (blended $/M tokens, 3:1 in:out)
 
 | Model | In $/M | Out $/M | Blended | vs OpenRouter | Context |
 |---|---|---|---|---|---|
-| `mimotp/mimo-v2.6-flash` | $0.0003 | $0.0007 | $0.0004 | −99.8% | 1000k |
 | `zai/glm-5.3-flash` | $0.0004 | $0.0013 | $0.0006 | −99% | 1000k |
-| `mm/MiniMax-M3.1-Flash` | $0.0004 | $0.0015 | $0.0007 | — | 1000k |
-| `mm/MiniMax-M3.1-Flash-Preview` | $0.0004 | $0.0015 | $0.0007 | — | 1000k |
 | `az/FW-GLM-5.3-Flash` | $0.0005 | $0.0016 | $0.0007 | — | 1000k |
 | `zai/glm-4.6v` | $0.0008 | $0.0022 | $0.0011 | −99.8% | 200k |
 | `az/DeepSeek-V4.1-Flash` | $0.0008 | $0.0030 | $0.0013 | — | 1000k |
-| `mm/MiniMax-M2.5` | $0.0008 | $0.0030 | $0.0013 | — | 204k |
-| `mm/MiniMax-M2.7` | $0.0008 | $0.0030 | $0.0013 | — | 204k |
-| `mm/MiniMax-M3` | $0.0008 | $0.0030 | $0.0013 | — | 1000k |
-| `mimotp/mimo-v2.6-pro` | $0.0011 | $0.0022 | $0.0014 | −99.8% | 1000k |
-| `cx/gpt-6-luna` | $0.0013 | $0.0063 | $0.0025 | −99% | 400k |
-| `mm/MiniMax-M2.5-highspeed` | $0.0015 | $0.0060 | $0.0026 | — | 204k |
-| `mm/MiniMax-M2.7-highspeed` | $0.0015 | $0.0060 | $0.0026 | — | 204k |
 | `mmcn/MiniMax-M2.5-highspeed` | $0.0015 | $0.0060 | $0.0026 | — | 204k |
-| `ag/gemini-3.8-flash-high` | $0.0019 | $0.0094 | $0.0037 | — | 1000k |
 | `az/gpt-5.4-mini` | $0.0019 | $0.011 | $0.0042 | −99.8% | 400k |
-| `oai/gpt-6-luna` | $0.0025 | $0.013 | $0.0050 | −98% | 1050k |
-| `orca/deepseek/deepseek-v4.1-flash-1017` | $0.0030 | $0.012 | $0.0053 | −98% | 1048k |
-| `mv/zai-glm-5-3-flash` | $0.0034 | $0.011 | $0.0053 | — | 1000k |
+| `cx/gpt-6-luna` | $0.0022 | $0.011 | $0.0045 | −98% | 400k |
 | `zai/glm-5.3` | $0.0035 | $0.011 | $0.0054 | −99% | 1000k |
-| `zai/glm-5.4` | $0.0035 | $0.011 | $0.0054 | — | 1000k |
-| `cb/deepseek-v4.1-flash-sg` | $0.0041 | $0.017 | $0.0072 | — | 1000k |
-| `ag/gemini-4-hydrogen` | $0.0037 | $0.019 | $0.0075 | −99.8% | 1048k |
+| `zai/glm-5.4` | $0.0035 | $0.011 | $0.0054 | −99.8% | 1000k |
+| `alicn/qwen3.8-flash` | $0.0037 | $0.012 | $0.0057 | −98% | 1000k |
+| `alicn/qwen3.8-omni-flash` | $0.0037 | $0.012 | $0.0057 | −98% | 1000k |
+| `alicn/deepseek-v4.1-flash` | $0.0037 | $0.015 | $0.0066 | −96% | 1000k |
+| `alicn/deepseek-v4.1-flash-1017` | $0.0037 | $0.015 | $0.0066 | −90% | 1000k |
 | `mv/mistral-medium-3-5` | $0.0037 | $0.019 | $0.0075 | −99.8% | 262k |
+| `alicn/deepseek-v4-flash-0731` | $0.0055 | $0.017 | $0.0083 | −91% | 1000k |
+| `cx/gpt-5.6-luna` | $0.0045 | $0.027 | $0.01 | −98% | 400k |
+| `cb/glm-5.3-flash` | $0.0071 | $0.024 | $0.011 | −76% | 1000k |
+| `cb/deepseek-v4.1-flash-sg` | $0.0067 | $0.027 | $0.012 | — | 1000k |
+| `cb/hy3` | $0.0066 | $0.028 | $0.012 | −95% | 192k |
+| `mv/zai-glm-5-3-flash` | $0.0075 | $0.025 | $0.012 | — | 1000k |
+| `cb/minimax-m3.1-flash` | $0.0071 | $0.029 | $0.012 | −95% | 1000k |
+| `nebula/glm-5.3-flash` | $0.01 | $0.03 | $0.015 | −68% | 1000k |
+| `apex/gpt-6-luna` | $0.0090 | $0.045 | $0.018 | −91% | 1000k |
+| `nebula/claude-haiku-5-5` | $0.01 | $0.05 | $0.02 | — | 1000k |
+| `nebula/deepseek-v4.1-flash-1017` | $0.01 | $0.05 | $0.02 | −69% | 1000k |
 
-_Full data for all 236 models: [`data/data.json`](data/data.json)._
+_Full data for all 149 models: [`data/data.json`](data/data.json)._
 
 ## How it works
 
